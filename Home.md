@@ -7,3 +7,5 @@ Hoseted by Heroku.
  - commands
    - exchange_rate/nowdate
    - nowdate
+
+Server url : https://herokuservertominicastle.herokuapp.com/
