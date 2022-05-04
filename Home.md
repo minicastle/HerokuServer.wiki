@@ -5,7 +5,7 @@ This code for Minicastle Heroku server.
 Hoseted by Heroku.
 
  - commands
-   - exchange_rate/nowdate
+   - exchange_rate
    - nowdate
 
 Server url : https://herokuservertominicastle.herokuapp.com/
